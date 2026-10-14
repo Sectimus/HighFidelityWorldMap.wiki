@@ -13,7 +13,7 @@ The Client is the code half of High Fidelity World Map. It is small and changes 
 ## What it contains
 
 - Lua code that draws the map inside the World Map pane.
-- Settings UI and the `/hfwm` toggle.
+- Settings UI and the `/hfwm` toggle. See [Settings](Addon:-Client/Settings) for every option.
 - Fog of war, zoom, and the cave and indoor overlays.
 - The low-resolution World and Continent maps in `WorldMap/`. These ship with the Client.
 - Generated data tables in `data/`: `FDIDMap.lua`, `MinimapTiles.lua`, `CaveData.lua`, `ZoneShapes.lua` and others. They are produced by the [Generator](Generator).
