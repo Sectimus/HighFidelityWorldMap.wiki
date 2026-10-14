@@ -8,7 +8,7 @@ The Client is the code half of High Fidelity World Map. It is small and changes 
 | CurseForge | [High Fidelity World Map](https://www.curseforge.com/projects/1701034) |
 | Source | `src/addon/client/` |
 | Release tag | `v*` (e.g. `v0.4.4`) |
-| Depends on | [Art](Addons/Art) (`## RequiredDeps`) |
+| Depends on | [Art](WoW-Addon%28s%29/Art) (`## RequiredDeps`) |
 
 ## What it contains
 

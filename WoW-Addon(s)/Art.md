@@ -15,7 +15,7 @@ Art is the map data half of High Fidelity World Map. It is large and rarely chan
 - Generated map tiles in `WorldMap/`.
 - A TOC file.
 
-It contains no Lua logic. The [Client](Addons/Client) loads these tiles by file path.
+It contains no Lua logic. The [Client](WoW-Addon%28s%29/Client) loads these tiles by file path.
 
 ## Why it is separate from Client
 
