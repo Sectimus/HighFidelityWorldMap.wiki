@@ -1,3 +1,5 @@
+# THIS WIKI IS STILL A WORK IN PROGRESS AS... I am playing wow forever.
+
 # High Fidelity World Map
 
 Turns the World of Warcraft map into a detailed, satellite-style picture of the world.
